@@ -1,0 +1,6 @@
+{
+  "name": "LoopTube",
+  "description": "A modern, beautifully styled Android application that plays and loops any YouTube song endlessly with speed control, local history, and bookmark management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
